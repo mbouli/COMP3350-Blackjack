@@ -15,15 +15,15 @@ Turn your volume up for the sound effects!
 ## GIF Demos
 **Win Scenario**
 <div align="left">
-<img src="https://github.com/mbouli/COMP3350-Blackjack/blob/main/gifs/win.gif" width="30%" />
+<img src="https://github.com/mbouli/COMP3350-Blackjack/blob/main/gifs/win.gif" width="65%" />
 </div>
 
 **Loss Scenario**
 <div align="left">
-<img src="https://github.com/mbouli/COMP3350-Blackjack/blob/main/gifs/loss.gif" width="30%" />
+<img src="https://github.com/mbouli/COMP3350-Blackjack/blob/main/gifs/loss.gif" width="65%" />
 </div>
 
 **Tie Scenario**
 <div align="left">
-<img src="https://github.com/mbouli/COMP3350-Blackjack/blob/main/gifs/tie.gif" width="30%" />
+<img src="https://github.com/mbouli/COMP3350-Blackjack/blob/main/gifs/tie.gif" width="65%" />
 </div>
