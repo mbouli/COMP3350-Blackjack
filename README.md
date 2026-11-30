@@ -11,3 +11,19 @@ Connect the Bitmap Display to MIPS first, then run. <br>
 Type a letter in the Run I/O tab and press ENTER: <br>
 H = Hit, S = Stand, R = Replay, Q = Quit <br>
 Turn your volume up for the sound effects!
+
+## GIF Demos
+**Win Scenario**
+<div align="left">
+<img src="https://github.com/mbouli/COMP3350-Blackjack/blob/main/gifs/win.gif" width="30%" />
+</div>
+
+**Loss Scenario**
+<div align="left">
+<img src="https://github.com/mbouli/COMP3350-Blackjack/blob/main/gifs/loss.gif" width="30%" />
+</div>
+
+**Tie Scenario**
+<div align="left">
+<img src="https://github.com/mbouli/COMP3350-Blackjack/blob/main/gifs/tie.gif" width="30%" />
+</div>
